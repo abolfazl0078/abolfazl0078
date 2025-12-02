@@ -1,0 +1,7 @@
+# Temporary files
+*.csv
+*.txt
+*.model
+*.vocab
+*.npy
+*.pth
